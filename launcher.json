@@ -18,7 +18,18 @@
       "language": "it",
       "about": "Roleplay in italiano: lezioni, case e una Hogwarts che vive.",
       "status": "http://80.211.81.241:27115/",
-      "discord": "https://discord.gg/S2prCzYA"
+      "discord": "https://discord.gg/AJqCJq88q3"
+    },
+    {
+      "id": "dev",
+      "name": "CHRONIX // DEV",
+      "host": "143.20.154.85",
+      "port": 27115,
+      "region": "EU",
+      "language": "it",
+      "about": "Server di sviluppo, riservato a staff e tester.",
+      "status": "http://143.20.154.85:27115/",
+      "discord": "https://discord.gg/AJqCJq88q3"
     }
   ],
   "modsFile": "mods.json",
