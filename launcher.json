@@ -29,10 +29,12 @@
       "language": "it",
       "about": "Server di sviluppo, riservato a staff e tester.",
       "status": "http://143.20.154.85:27115/",
-      "discord": "https://discord.gg/AJqCJq88q3"
+      "discord": "https://discord.gg/AJqCJq88q3",
+      "modsFile": "mods-dev.json",
+      "modsSha256": "0d9d53705fc38d94a9a192eebf9f017c91c16f9f8e39f699d43926f0675b23f6"
     }
   ],
   "modsFile": "mods.json",
-  "modsSha256": "0d9d53705fc38d94a9a192eebf9f017c91c16f9f8e39f699d43926f0675b23f6",
+  "modsSha256": "7d160f09d8ad13c4a94afeef4fd70a88905d9c449f8bfc8f638287e449a743a9",
   "news": []
 }
