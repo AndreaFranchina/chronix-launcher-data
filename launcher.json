@@ -12,12 +12,12 @@
     {
       "id": "ita",
       "name": "CHRONIX // ITALIA",
-      "host": "80.211.81.241",
-      "port": 27115,
+      "host": "45.141.57.102",
+      "port": 38010,
       "region": "EU",
       "language": "it",
       "about": "Roleplay in italiano: lezioni, case e una Hogwarts che vive.",
-      "status": "http://80.211.81.241:27115/",
+      "status": "http://45.141.57.102:38010/",
       "discord": "https://discord.gg/AJqCJq88q3"
     },
     {
