@@ -52,10 +52,10 @@
       "modsFile": "mods-dev.json",
       "modsSha256": "0d9d53705fc38d94a9a192eebf9f017c91c16f9f8e39f699d43926f0675b23f6",
       "build": {
-        "version": "forgemp-0.8.34",
-        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/forgemp-0.8.34/ForgeMP-0.8.34.zip",
-        "sha256": "f36652ee8ca162df3f58234a3807ea63d66cdee7ecacb348f8bc87846d5292ab",
-        "bytes": 259905850,
+        "version": "forgemp-0.8.35",
+        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/forgemp-0.8.35/ForgeMP-0.8.35.zip",
+        "sha256": "331264f64412f62780c86bfa33de211e4177ca15f1f5f87a7c881f9ee836043c",
+        "bytes": 259906030,
         "linkExpires": ""
       }
     }
