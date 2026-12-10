@@ -52,10 +52,10 @@
       "modsFile": "mods-dev.json",
       "modsSha256": "0d9d53705fc38d94a9a192eebf9f017c91c16f9f8e39f699d43926f0675b23f6",
       "build": {
-        "version": "chronixmp-0.9.10",
-        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.10/ChronixMP-0.9.10.zip",
-        "sha256": "82d32687e3cf348ace19fdc184cc0a5b31018759242a7143303e64df6801a9f9",
-        "bytes": 260318922,
+        "version": "chronixmp-0.9.11",
+        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.11/ChronixMP-0.9.11.zip",
+        "sha256": "51297ebda4ccfa18c59b63dd90493338b51904f505b39350110cdc27a2abe91d",
+        "bytes": 260374696,
         "linkExpires": ""
       }
     }
