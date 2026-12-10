@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minLauncher": "0.9.0",
+  "minLauncher": "0.11.0",
   "build": {
     "version": "1.16.4",
     "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/hmp-1.16.4/ArcaneMP-1.16.4.zip",
@@ -52,10 +52,10 @@
       "modsFile": "mods-dev.json",
       "modsSha256": "0d9d53705fc38d94a9a192eebf9f017c91c16f9f8e39f699d43926f0675b23f6",
       "build": {
-        "version": "forgemp-0.9.9",
-        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/forgemp-0.9.9/ChronixMP-0.9.9.zip",
-        "sha256": "c716f1dd84720e7026162e7d970dd25bec05da1d7efa1c14d4fa7f138c80ebba",
-        "bytes": 260137376,
+        "version": "chronixmp-0.9.10",
+        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.10/ChronixMP-0.9.10.zip",
+        "sha256": "82d32687e3cf348ace19fdc184cc0a5b31018759242a7143303e64df6801a9f9",
+        "bytes": 260318922,
         "linkExpires": ""
       }
     }
