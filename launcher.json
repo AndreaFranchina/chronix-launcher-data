@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minLauncher": "0.11.0",
+  "minLauncher": "0.13.0",
   "build": {
     "version": "1.18.1",
     "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/hmp-1.18.1/ArcaneMP-1.18.1.zip",
