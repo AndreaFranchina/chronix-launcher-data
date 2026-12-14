@@ -33,10 +33,10 @@
       "modsFile": "mods-dev.json",
       "modsSha256": "19e3a1296433cf28aa7bb0c550e05ddad48c0d4ef62db5dd89ad72e4f79ed6a7",
       "build": {
-        "version": "1.18.1",
-        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/hmp-1.18.1/ArcaneMP-1.18.1.zip",
-        "sha256": "250a87de65ffd28ba355cdc6cb59192b0d5ccfa8293811ccbf4efdaa125d921b",
-        "bytes": 446967304,
+        "version": "1.18.2",
+        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/hmp-1.18.2/ArcaneMP-1.18.2.zip",
+        "sha256": "c01c18c9c8bb4c75de065ec793f85ac6369799100f4d5e8b73606d76e7899aa4",
+        "bytes": 446993629,
         "linkExpires": ""
       }
     },
