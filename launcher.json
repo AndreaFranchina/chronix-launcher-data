@@ -52,14 +52,14 @@
       "modsFile": "mods-dev.json",
       "modsSha256": "fcfe53e499caa493c27e182bc818709a91d328fe33f39109991dca594e6174cc",
       "build": {
-        "version": "chronixmp-0.9.46",
-        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.46/ChronixMP-0.9.46.zip",
-        "sha256": "4c6688128f2d2bbb4e543c2ef386e842ba0ee9565cb3a2e806b21bf0ef69730b",
-        "bytes": 261341002,
+        "version": "chronixmp-0.9.47",
+        "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.47/ChronixMP-0.9.47.zip",
+        "sha256": "3fb87f6d68a7f1668b0e986f6dc2e74729b9be93cfeac1765f1ab6c89c555f41",
+        "bytes": 261342394,
         "linkExpires": "",
         "files": {
-          "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.46/files.json",
-          "sha256": "b60290c7916708af88aee97d1bf6b7445479f2581fbd7b42e06392e11652162a"
+          "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/chronixmp-0.9.47/files.json",
+          "sha256": "4d790d7646c03b8fcedc2c2f058991c923864134779d15a809548457474aac29"
         }
       }
     }
