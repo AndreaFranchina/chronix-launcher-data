@@ -2,10 +2,10 @@
   "schema": 1,
   "minLauncher": "0.13.0",
   "build": {
-    "version": "1.18.2",
-    "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/hmp-1.18.2/ArcaneMP-1.18.2.zip",
-    "sha256": "c01c18c9c8bb4c75de065ec793f85ac6369799100f4d5e8b73606d76e7899aa4",
-    "bytes": 446993629,
+    "version": "1.20.0",
+    "url": "https://github.com/AndreaFranchina/chronix-launcher-data/releases/download/hmp-1.20.0/ArcaneMP-1.20.0.zip",
+    "sha256": "c9f694d8a2e20459519136f04547a3846244233067c4119c8260a024c486cc00",
+    "bytes": 451438614,
     "linkExpires": ""
   },
   "servers": [
